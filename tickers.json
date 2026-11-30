@@ -1,0 +1,40 @@
+{
+  "groups": [
+    {
+      "id": "us_indices",
+      "title": "美股 5 大指數",
+      "subtitle": "每日美股收盤後自動更新",
+      "currency": "",
+      "items": [
+        { "symbol": "^GSPC", "display": "S&P 500", "name": "標普 500 指數", "decimals": 2 },
+        { "symbol": "^IXIC", "display": "NASDAQ", "name": "那斯達克綜合", "decimals": 2 },
+        { "symbol": "^DJI", "display": "DOW", "name": "道瓊工業指數", "decimals": 2 },
+        { "symbol": "^SOX", "display": "SOX", "name": "費城半導體", "decimals": 2 },
+        { "symbol": "^RUT", "display": "RUT", "name": "羅素 2000", "decimals": 2 }
+      ]
+    },
+    {
+      "id": "us_stocks",
+      "title": "美股追蹤",
+      "subtitle": "個股與 ETF（含拆股還原）",
+      "currency": "$",
+      "items": [
+        { "symbol": "GOOG", "display": "GOOG", "name": "谷歌 Alphabet", "decimals": 2 },
+        { "symbol": "TSLA", "display": "TSLA", "name": "特斯拉 Tesla", "decimals": 2 },
+        { "symbol": "IBIT", "display": "IBIT", "name": "比特幣 ETF", "decimals": 2 },
+        { "symbol": "SOXX", "display": "SOXX", "name": "半導體 ETF（拆股後）", "decimals": 2 }
+      ]
+    },
+    {
+      "id": "tw_stocks",
+      "title": "台股追蹤",
+      "subtitle": "每日台股收盤後自動更新",
+      "currency": "NT$",
+      "items": [
+        { "symbol": "0050.TW", "display": "0050", "name": "元大台灣50", "decimals": 2 },
+        { "symbol": "2330.TW", "display": "2330", "name": "台積電", "decimals": 1 },
+        { "symbol": "00981A.TW", "display": "00981A", "name": "主動統一台股增長", "decimals": 2 }
+      ]
+    }
+  ]
+}

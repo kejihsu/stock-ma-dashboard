@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>均線戰情儀表板</title>
+
+  <!-- iPhone 加入主畫面全螢幕 App 設定 -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="均線戰情" />
+  <meta name="theme-color" content="#090c11" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="180x180" href="./apple-touch-icon.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+
+  <style>
+    :root {
+      --bg: #090c11;
+      --surface: #111620;
+      --surface-hover: #151c29;
+      --border: rgba(255, 255, 255, 0.075);
+      --divider: rgba(255, 255, 255, 0.065);
+      --text-primary: #f1f5f9;
+      --text-secondary: #9aa7b8;
+      --text-muted: #68768a;
+      --pill-bg: #171e2b;
+      --pill-active-bg: #253247;
+      --pill-active-border: rgba(125, 179, 255, 0.45);
+      --up-color: #2fd67b;
+      --down-color: #f05656;
+      --na-color: #68768a;
+
+      --scale: 1;
+      --mono: ui-monospace, "SF Mono", "Cascadia Mono", "Consolas", "Menlo", monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    }
+
+    body.tw-colors {
+      --up-color: #f05656;
+      --down-color: #2fd67b;
+    }
+
+    body.large-text {
+      --scale: 1.18;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text-primary);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+
+    /* 頂部固定導覽列（支援 iPhone 動態島／瀏海安全區） */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(9, 12, 17, 0.88);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+      padding: calc(12px + env(safe-area-inset-top)) 16px 12px;
+    }
+
+    .topbar-inner {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .brand-title {
+      font-size: calc(20px * var(--scale));
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin: 0;
+      line-height: 1.25;
+    }
+
+    .brand-meta {
+      font-size: calc(12.5px * var(--scale));
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .ctrl-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--pill-bg);
+      color: var(--text-secondary);
+      border-radius: 999px;
+      padding: 7px 12px;
+      font-size: calc(13px * var(--scale));
+      font-family: var(--sans);
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .ctrl-btn:hover {
+      background: var(--surface-hover);
+      color: var(--text-primary);
+    }
+
+    .ctrl-btn.active {
+      background: var(--pill-active-bg);
+      color: var(--text-primary);
+      border-color: var(--pill-active-border);
+    }
+
+    /* 分組快速切換列 */
+    .tabs {
+      display: flex;
+      gap: 8px;
+      margin-top: 12px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+      scrollbar-width: none;
+    }
+
+    .tabs::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab-btn {
+      flex: 0 0 auto;
+      appearance: none;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text-secondary);
+      border-radius: 10px;
+      padding: 7px 14px;
+      font-size: calc(14px * var(--scale));
+      font-family: var(--sans);
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--text-primary);
+      color: #090c11;
+      border-color: var(--text-primary);
+    }
+
+    /* 主內容區 */
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 18px 16px calc(40px + env(safe-area-inset-bottom));
+    }
+
+    .group-section {
+      margin-bottom: 28px;
+    }
+
+    .group-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin: 0 4px 12px;
+      flex-wrap: wrap;
+    }
+
+    .group-title {
+      font-size: calc(16px * var(--scale));
+      font-weight: 700;
+      color: var(--text-secondary);
+      letter-spacing: 0.03em;
+      margin: 0;
+    }
+
+    .group-date {
+      font-size: calc(12.5px * var(--scale));
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .card-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    /* 單檔標的卡片（高度還原深色卡片視覺） */
+    .stock-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px 20px 14px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--divider);
+    }
+
+    .ticker-info {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+      min-width: 0;
+    }
+
+    .ticker-symbol {
+      font-size: calc(21px * var(--scale));
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: 0.01em;
+    }
+
+    .ticker-name {
+      font-size: calc(14.5px * var(--scale));
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .price-block {
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .ticker-price {
+      font-family: var(--mono);
+      font-size: calc(26px * var(--scale));
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: -0.02em;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.15;
+    }
+
+    .day-change {
+      font-family: var(--mono);
+      font-size: calc(12.5px * var(--scale));
+      margin-top: 3px;
+      font-variant-numeric: tabular-nums;
+      color: var(--text-muted);
+    }
+
+    .day-change.up { color: var(--up-color); }
+    .day-change.down { color: var(--down-color); }
+
+    /* 三條均線列 */
+    .ma-list {
+      margin-top: 4px;
+    }
+
+    .ma-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--divider);
+    }
+
+    .ma-row:last-child {
+      border-bottom: none;
+      padding-bottom: 6px;
+    }
+
+    .ma-left {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .ma-label {
+      font-size: calc(16.5px * var(--scale));
+      font-weight: 600;
+      color: #cbd5e1;
+    }
+
+    .ma-days {
+      font-size: calc(14px * var(--scale));
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ma-right {
+      display: flex;
+      align-items: baseline;
+      justify-content: flex-end;
+      gap: 14px;
+      flex-wrap: wrap;
+      text-align: right;
+    }
+
+    .ma-value {
+      font-family: var(--mono);
+      font-size: calc(17px * var(--scale));
+      font-weight: 500;
+      color: #cbd5e1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ma-diff {
+      font-family: var(--mono);
+      font-size: calc(15.5px * var(--scale));
+      font-weight: 600;
+      min-width: calc(96px * var(--scale));
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .ma-diff.above { color: var(--up-color); }
+    .ma-diff.below { color: var(--down-color); }
+    .ma-diff.na { color: var(--na-color); font-family: var(--sans); font-weight: 500; }
+
+    .error-msg {
+      padding: 12px 0 4px;
+      color: #f59e0b;
+      font-size: calc(14px * var(--scale));
+    }
+
+    /* 底部說明 */
+    .footer-note {
+      margin-top: 28px;
+      padding: 16px 18px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: calc(13px * var(--scale));
+      line-height: 1.75;
+    }
+
+    .footer-note strong {
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    @media (max-width: 440px) {
+      .stock-card {
+        padding: 18px 16px 12px;
+      }
+      .ma-right {
+        gap: 10px;
+      }
+      .ma-diff {
+        min-width: calc(84px * var(--scale));
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="header-row">
+        <div class="brand">
+          <h1 class="brand-title">均線戰情儀表板</h1>
+          <div class="brand-meta" id="updatedAt">載入資料中…</div>
+        </div>
+        <div class="controls">
+          <button class="ctrl-btn" id="btnLarge" type="button">大字模式：關</button>
+          <button class="ctrl-btn" id="btnColor" type="button">美股色（高綠低紅）</button>
+          <button class="ctrl-btn" id="btnRefresh" type="button">更新</button>
+        </div>
+      </div>
+
+      <nav class="tabs" id="tabs" aria-label="市場分組">
+        <button class="tab-btn active" data-group="all" type="button">全部</button>
+        <button class="tab-btn" data-group="us_indices" type="button">美股 5 大指數</button>
+        <button class="tab-btn" data-group="us_stocks" type="button">美股追蹤</button>
+        <button class="tab-btn" data-group="tw_stocks" type="button">台股追蹤</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="app"></div>
+
+    <section class="footer-note">
+      <div><strong>閱讀說明：</strong></div>
+      <div>• <strong>月線（20日）／季線（60日）／年線（240日）</strong>：依最近 20、60、240 個交易日還原收盤價計算。</div>
+      <div>• <strong>高／低 %</strong>：目前收盤價高於或低於該條均線的百分比（乖離率）。</div>
+      <div>• <strong>自動更新排程</strong>：台股收盤後（平日 14:15）、美股收盤後（週二～週六 06:15）由 GitHub 雲端自動更新。</div>
+      <div>• <strong>iPhone 當 App 看</strong>：用 Safari 開啟此頁 → 點底部「分享」→ 選「加入主畫面」，桌面即有全螢幕 App 圖示。</div>
+    </section>
+  </main>
+
+  <!-- 本機雙擊與離線快取用後備資料 -->
+  <script src="./data.js"></script>
+  <script>
+    (function () {
+      const STORAGE_LARGE = "ma_dash_large_text";
+      const STORAGE_COLOR = "ma_dash_tw_colors";
+      const STORAGE_TAB = "ma_dash_active_tab";
+
+      let currentData = window.__MA_DATA__ || null;
+      let activeGroup = localStorage.getItem(STORAGE_TAB) || "all";
+
+      const appEl = document.getElementById("app");
+      const updatedAtEl = document.getElementById("updatedAt");
+      const btnLarge = document.getElementById("btnLarge");
+      const btnColor = document.getElementById("btnColor");
+      const btnRefresh = document.getElementById("btnRefresh");
+      const tabsEl = document.getElementById("tabs");
+
+      function formatNumber(val, decimals) {
+        if (val === null || val === undefined || Number.isNaN(val)) return "—";
+        return Number(val).toLocaleString("en-US", {
+          minimumFractionDigits: decimals,
+          maximumFractionDigits: decimals,
+        });
+      }
+
+      function formatPrice(currency, val, decimals) {
+        return (currency || "") + formatNumber(val, decimals);
+      }
+
+      function applyPreferences() {
+        const isLarge = localStorage.getItem(STORAGE_LARGE) === "1";
+        document.body.classList.toggle("large-text", isLarge);
+        btnLarge.classList.toggle("active", isLarge);
+        btnLarge.textContent = isLarge ? "大字模式：開" : "大字模式：關";
+
+        const isTw = localStorage.getItem(STORAGE_COLOR) === "1";
+        document.body.classList.toggle("tw-colors", isTw);
+        btnColor.classList.toggle("active", isTw);
+        btnColor.textContent = isTw ? "台股色（高紅低綠）" : "美股色（高綠低紅）";
+
+        tabsEl.querySelectorAll(".tab-btn").forEach((btn) => {
+          btn.classList.toggle("active", btn.dataset.group === activeGroup);
+        });
+      }
+
+      function renderCard(item) {
+        if (item.status !== "ok") {
+          return `
+            <article class="stock-card">
+              <div class="card-top">
+                <div class="ticker-info">
+                  <span class="ticker-symbol">${item.display}</span>
+                  <span class="ticker-name">${item.name}</span>
+                </div>
+              </div>
+              <div class="error-msg">暫時無法取得資料，下輪排程會自動重試。</div>
+            </article>
+          `;
+        }
+
+        const decimals = item.decimals ?? 2;
+        const priceStr = formatPrice(item.currency, item.price, decimals);
+        const daySign = item.dayChangePct > 0 ? "+" : "";
+        const dayClass = item.dayChangePct > 0 ? "up" : item.dayChangePct < 0 ? "down" : "";
+        const dayText = `前日比 ${daySign}${item.dayChangePct.toFixed(2)}%`;
+
+        const maRowsHtml = (item.mas || [])
+          .map((ma) => {
+            if (!ma.available) {
+              return `
+                <div class="ma-row">
+                  <div class="ma-left">
+                    <span class="ma-label">${ma.label}</span>
+                    <span class="ma-days">${ma.daysLabel}</span>
+                  </div>
+                  <div class="ma-right">
+                    <span class="ma-diff na">上市未滿 ${ma.window} 日（目前 ${ma.availableDays} 日）</span>
+                  </div>
+                </div>
+              `;
+            }
+
+            const maPriceStr = formatPrice(item.currency, ma.value, decimals);
+            const absPct = Math.abs(ma.diffPct).toFixed(2);
+            const isAbove = ma.direction === "above";
+            const arrow = isAbove ? "▲" : "▼";
+            const word = isAbove ? "高" : "低";
+            const cls = isAbove ? "above" : "below";
+
+            return `
+              <div class="ma-row">
+                <div class="ma-left">
+                  <span class="ma-label">${ma.label}</span>
+                  <span class="ma-days">${ma.daysLabel}</span>
+                </div>
+                <div class="ma-right">
+                  <span class="ma-value">${maPriceStr}</span>
+                  <span class="ma-diff ${cls}">${arrow} ${word} ${absPct}%</span>
+                </div>
+              </div>
+            `;
+          })
+          .join("");
+
+        return `
+          <article class="stock-card">
+            <div class="card-top">
+              <div class="ticker-info">
+                <span class="ticker-symbol">${item.display}</span>
+                <span class="ticker-name">${item.name}</span>
+              </div>
+              <div class="price-block">
+                <div class="ticker-price">${priceStr}</div>
+                <div class="day-change ${dayClass}">${dayText}</div>
+              </div>
+            </div>
+            <div class="ma-list">
+              ${maRowsHtml}
+            </div>
+          </article>
+        `;
+      }
+
+      function render() {
+        if (!currentData || !currentData.groups) {
+          appEl.innerHTML = `<div class="footer-note">目前尚未載入股價資料，請稍後按右上角「更新」。</div>`;
+          return;
+        }
+
+        updatedAtEl.textContent = `台灣時間更新：${currentData.updatedAtTw}`;
+
+        const visibleGroups =
+          activeGroup === "all"
+            ? currentData.groups
+            : currentData.groups.filter((g) => g.id === activeGroup);
+
+        appEl.innerHTML = visibleGroups
+          .map((group) => {
+            const firstOk = (group.items || []).find((i) => i.status === "ok" && i.tradeDate);
+            const dateBadge = firstOk ? `收盤日 ${firstOk.tradeDate}` : "";
+            const cardsHtml = (group.items || []).map(renderCard).join("");
+            return `
+              <section class="group-section">
+                <div class="group-header">
+                  <h2 class="group-title">${group.title}</h2>
+                  <span class="group-date">${dateBadge}</span>
+                </div>
+                <div class="card-list">${cardsHtml}</div>
+              </section>
+            `;
+          })
+          .join("");
+      }
+
+      async function fetchFreshData(showFeedback) {
+        if (location.protocol === "file:") {
+          render();
+          return;
+        }
+        try {
+          if (showFeedback) btnRefresh.textContent = "更新中…";
+          const res = await fetch(`./data.json?t=${Date.now()}`, { cache: "no-store" });
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          currentData = await res.json();
+          render();
+          if (showFeedback) {
+            btnRefresh.textContent = "已更新";
+            setTimeout(() => (btnRefresh.textContent = "更新"), 1200);
+          }
+        } catch (err) {
+          console.warn("Fetch data.json fallback to data.js:", err);
+          render();
+          if (showFeedback) btnRefresh.textContent = "更新";
+        }
+      }
+
+      btnLarge.addEventListener("click", () => {
+        const next = localStorage.getItem(STORAGE_LARGE) === "1" ? "0" : "1";
+        localStorage.setItem(STORAGE_LARGE, next);
+        applyPreferences();
+      });
+
+      btnColor.addEventListener("click", () => {
+        const next = localStorage.getItem(STORAGE_COLOR) === "1" ? "0" : "1";
+        localStorage.setItem(STORAGE_COLOR, next);
+        applyPreferences();
+      });
+
+      btnRefresh.addEventListener("click", () => fetchFreshData(true));
+
+      tabsEl.addEventListener("click", (e) => {
+        const btn = e.target.closest(".tab-btn");
+        if (!btn) return;
+        activeGroup = btn.dataset.group;
+        localStorage.setItem(STORAGE_TAB, activeGroup);
+        applyPreferences();
+        render();
+      });
+
+      applyPreferences();
+      render();
+      fetchFreshData(false);
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "name": "均線戰情儀表板",
+  "short_name": "均線戰情",
+  "description": "美股與台股 20日／60日／240日均線乖離率儀表板",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090c11",
+  "theme_color": "#090c11",
+  "icons": [
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
