@@ -1,6 +1,6 @@
 window.__MA_DATA__ = {
-  "updatedAtTw": "2026-12-03 15:03",
-  "updatedAtIso": "2026-12-03T15:03:32+08:00",
+  "updatedAtTw": "2026-12-04 05:32",
+  "updatedAtIso": "2026-12-04T05:32:25+08:00",
   "groups": [
     {
       "id": "us_indices",
@@ -13,11 +13,11 @@ window.__MA_DATA__ = {
           "name": "標普 500 指數",
           "currency": "",
           "decimals": 2,
-          "price": 7401.26,
-          "prevClose": 7404.2,
-          "dayChange": -2.94,
-          "dayChangePct": -0.04,
-          "tradeDate": "2026-12-02",
+          "price": 7405.98,
+          "prevClose": 7401.26,
+          "dayChange": 4.72,
+          "dayChangePct": 0.06,
+          "tradeDate": "2026-12-03",
           "historyDays": 501,
           "exchange": "SNP",
           "mas": [
@@ -27,8 +27,8 @@ window.__MA_DATA__ = {
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 7374.96,
-              "diffPct": 0.36,
+              "value": 7360.83,
+              "diffPct": 0.61,
               "direction": "above"
             },
             {
@@ -37,8 +37,8 @@ window.__MA_DATA__ = {
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 7586.94,
-              "diffPct": -2.45,
+              "value": 7583.1,
+              "diffPct": -2.34,
               "direction": "below"
             },
             {
@@ -47,8 +47,8 @@ window.__MA_DATA__ = {
               "daysLabel": "240日",
               "window": 240,
               "available": true,
-              "value": 7286.87,
-              "diffPct": 1.57,
+              "value": 7289.5,
+              "diffPct": 1.6,
               "direction": "above"
             }
           ],
@@ -60,11 +60,11 @@ window.__MA_DATA__ = {
           "name": "那斯達克綜合",
           "currency": "",
           "decimals": 2,
-          "price": 24689.01,
-          "prevClose": 24800.05,
-          "dayChange": -111.04,
-          "dayChangePct": -0.45,
-          "tradeDate": "2026-12-02",
+          "price": 24773.02,
+          "prevClose": 24689.01,
+          "dayChange": 84.01,
+          "dayChangePct": 0.34,
+          "tradeDate": "2026-12-03",
           "historyDays": 501,
           "exchange": "NIM",
           "mas": [
@@ -74,8 +74,8 @@ window.__MA_DATA__ = {
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 24509.51,
-              "diffPct": 0.73,
+              "value": 24461.33,
+              "diffPct": 1.27,
               "direction": "above"
             },
             {
@@ -84,8 +84,8 @@ window.__MA_DATA__ = {
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 25897.45,
-              "diffPct": -4.67,
+              "value": 25872.77,
+              "diffPct": -4.25,
               "direction": "below"
             },
             {
@@ -94,8 +94,8 @@ window.__MA_DATA__ = {
               "daysLabel": "240日",
               "window": 240,
               "available": true,
-              "value": 24893.14,
-              "diffPct": -0.82,
+              "value": 24900.5,
+              "diffPct": -0.51,
               "direction": "below"
             }
           ],
@@ -107,11 +107,11 @@ window.__MA_DATA__ = {
           "name": "道瓊工業指數",
           "currency": "",
           "decimals": 2,
-          "price": 51257.32,
-          "prevClose": 50935.33,
-          "dayChange": 321.99,
-          "dayChangePct": 0.63,
-          "tradeDate": "2026-12-02",
+          "price": 51156.87,
+          "prevClose": 51257.32,
+          "dayChange": -100.45,
+          "dayChangePct": -0.2,
+          "tradeDate": "2026-12-03",
           "historyDays": 501,
           "exchange": "DJI",
           "mas": [
@@ -121,8 +121,8 @@ window.__MA_DATA__ = {
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 51065.81,
-              "diffPct": 0.38,
+              "value": 50955.84,
+              "diffPct": 0.39,
               "direction": "above"
             },
             {
@@ -131,8 +131,8 @@ window.__MA_DATA__ = {
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 51598.19,
-              "diffPct": -0.66,
+              "value": 51577.8,
+              "diffPct": -0.82,
               "direction": "below"
             },
             {
@@ -141,8 +141,8 @@ window.__MA_DATA__ = {
               "daysLabel": "240日",
               "window": 240,
               "available": true,
-              "value": 50516.34,
-              "diffPct": 1.47,
+              "value": 50529.69,
+              "diffPct": 1.24,
               "direction": "above"
             }
           ],
@@ -154,11 +154,11 @@ window.__MA_DATA__ = {
           "name": "費城半導體",
           "currency": "",
           "decimals": 2,
-          "price": 9626.8,
-          "prevClose": 9883.19,
-          "dayChange": -256.39,
-          "dayChangePct": -2.59,
-          "tradeDate": "2026-12-02",
+          "price": 10002.29,
+          "prevClose": 9626.8,
+          "dayChange": 375.49,
+          "dayChangePct": 3.9,
+          "tradeDate": "2026-12-03",
           "historyDays": 501,
           "exchange": "NIM",
           "mas": [
@@ -168,8 +168,8 @@ window.__MA_DATA__ = {
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 9599.24,
-              "diffPct": 0.29,
+              "value": 9585.93,
+              "diffPct": 4.34,
               "direction": "above"
             },
             {
@@ -178,8 +178,8 @@ window.__MA_DATA__ = {
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 11124.0,
-              "diffPct": -13.46,
+              "value": 11091.85,
+              "diffPct": -9.82,
               "direction": "below"
             },
             {
@@ -188,8 +188,8 @@ window.__MA_DATA__ = {
               "daysLabel": "240日",
               "window": 240,
               "available": true,
-              "value": 10423.07,
-              "diffPct": -7.64,
+              "value": 10436.14,
+              "diffPct": -4.16,
               "direction": "below"
             }
           ],
@@ -201,11 +201,11 @@ window.__MA_DATA__ = {
           "name": "羅素 2000",
           "currency": "",
           "decimals": 2,
-          "price": 2781.24,
-          "prevClose": 2766.06,
-          "dayChange": 15.18,
-          "dayChangePct": 0.55,
-          "tradeDate": "2026-12-02",
+          "price": 2778.7,
+          "prevClose": 2781.24,
+          "dayChange": -2.54,
+          "dayChangePct": -0.09,
+          "tradeDate": "2026-12-03",
           "historyDays": 501,
           "exchange": "WCB",
           "mas": [
@@ -215,8 +215,8 @@ window.__MA_DATA__ = {
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 2747.12,
-              "diffPct": 1.24,
+              "value": 2743.21,
+              "diffPct": 1.29,
               "direction": "above"
             },
             {
@@ -225,7 +225,7 @@ window.__MA_DATA__ = {
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 2796.5,
+              "value": 2794.12,
               "diffPct": -0.55,
               "direction": "below"
             },
@@ -235,8 +235,8 @@ window.__MA_DATA__ = {
               "daysLabel": "240日",
               "window": 240,
               "available": true,
-              "value": 2781.99,
-              "diffPct": -0.03,
+              "value": 2783.12,
+              "diffPct": -0.16,
               "direction": "below"
             }
           ],
@@ -255,11 +255,11 @@ window.__MA_DATA__ = {
           "name": "谷歌 Alphabet",
           "currency": "$",
           "decimals": 2,
-          "price": 288.49,
-          "prevClose": 296.6,
-          "dayChange": -8.11,
-          "dayChangePct": -2.73,
-          "tradeDate": "2026-12-02",
+          "price": 287.74,
+          "prevClose": 288.49,
+          "dayChange": -0.75,
+          "dayChangePct": -0.26,
+          "tradeDate": "2026-12-03",
           "historyDays": 501,
           "exchange": "NMS",
           "mas": [
@@ -269,8 +269,8 @@ window.__MA_DATA__ = {
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 282.59,
-              "diffPct": 2.09,
+              "value": 282.62,
+              "diffPct": 1.81,
               "direction": "above"
             },
             {
@@ -279,8 +279,8 @@ window.__MA_DATA__ = {
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 315.57,
-              "diffPct": -8.58,
+              "value": 314.89,
+              "diffPct": -8.62,
               "direction": "below"
             },
             {
@@ -289,8 +289,8 @@ window.__MA_DATA__ = {
               "daysLabel": "240日",
               "window": 240,
               "available": true,
-              "value": 332.05,
-              "diffPct": -13.12,
+              "value": 331.98,
+              "diffPct": -13.33,
               "direction": "below"
             }
           ],
@@ -302,11 +302,11 @@ window.__MA_DATA__ = {
           "name": "特斯拉 Tesla",
           "currency": "$",
           "decimals": 2,
-          "price": 424.59,
-          "prevClose": 424.46,
-          "dayChange": 0.13,
-          "dayChangePct": 0.03,
-          "tradeDate": "2026-12-02",
+          "price": 424.76,
+          "prevClose": 424.59,
+          "dayChange": 0.17,
+          "dayChangePct": 0.04,
+          "tradeDate": "2026-12-03",
           "historyDays": 501,
           "exchange": "NMS",
           "mas": [
@@ -316,8 +316,8 @@ window.__MA_DATA__ = {
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 385.01,
-              "diffPct": 10.28,
+              "value": 386.99,
+              "diffPct": 9.76,
               "direction": "above"
             },
             {
@@ -326,8 +326,8 @@ window.__MA_DATA__ = {
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 378.19,
-              "diffPct": 12.27,
+              "value": 379.14,
+              "diffPct": 12.03,
               "direction": "above"
             },
             {
@@ -336,8 +336,8 @@ window.__MA_DATA__ = {
               "daysLabel": "240日",
               "window": 240,
               "available": true,
-              "value": 390.82,
-              "diffPct": 8.64,
+              "value": 390.57,
+              "diffPct": 8.75,
               "direction": "above"
             }
           ],
@@ -349,11 +349,11 @@ window.__MA_DATA__ = {
           "name": "比特幣 ETF",
           "currency": "$",
           "decimals": 2,
-          "price": 33.72,
-          "prevClose": 34.19,
-          "dayChange": -0.47,
-          "dayChangePct": -1.37,
-          "tradeDate": "2026-12-02",
+          "price": 29.67,
+          "prevClose": 33.72,
+          "dayChange": -4.05,
+          "dayChangePct": -12.01,
+          "tradeDate": "2026-12-03",
           "historyDays": 501,
           "exchange": "NGM",
           "mas": [
@@ -363,8 +363,8 @@ window.__MA_DATA__ = {
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 37.52,
-              "diffPct": -10.12,
+              "value": 36.73,
+              "diffPct": -19.23,
               "direction": "below"
             },
             {
@@ -373,8 +373,8 @@ window.__MA_DATA__ = {
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 43.29,
-              "diffPct": -22.11,
+              "value": 43.05,
+              "diffPct": -31.07,
               "direction": "below"
             },
             {
@@ -383,8 +383,8 @@ window.__MA_DATA__ = {
               "daysLabel": "240日",
               "window": 240,
               "available": true,
-              "value": 41.88,
-              "diffPct": -19.49,
+              "value": 41.81,
+              "diffPct": -29.03,
               "direction": "below"
             }
           ],
@@ -396,11 +396,11 @@ window.__MA_DATA__ = {
           "name": "半導體 ETF（拆股後）",
           "currency": "$",
           "decimals": 2,
-          "price": 141.16,
-          "prevClose": 144.86,
-          "dayChange": -3.7,
-          "dayChangePct": -2.55,
-          "tradeDate": "2026-12-02",
+          "price": 147.3,
+          "prevClose": 141.16,
+          "dayChange": 6.14,
+          "dayChangePct": 4.35,
+          "tradeDate": "2026-12-03",
           "historyDays": 501,
           "exchange": "NGM",
           "mas": [
@@ -410,8 +410,8 @@ window.__MA_DATA__ = {
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 140.62,
-              "diffPct": 0.39,
+              "value": 140.47,
+              "diffPct": 4.86,
               "direction": "above"
             },
             {
@@ -420,8 +420,8 @@ window.__MA_DATA__ = {
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 164.77,
-              "diffPct": -14.33,
+              "value": 164.27,
+              "diffPct": -10.33,
               "direction": "below"
             },
             {
@@ -430,8 +430,8 @@ window.__MA_DATA__ = {
               "daysLabel": "240日",
               "window": 240,
               "available": true,
-              "value": 153.17,
-              "diffPct": -7.84,
+              "value": 153.38,
+              "diffPct": -3.96,
               "direction": "below"
             }
           ],
@@ -450,11 +450,11 @@ window.__MA_DATA__ = {
           "name": "元大台灣50",
           "currency": "NT$",
           "decimals": 2,
-          "price": 99.2,
+          "price": 97.3,
           "prevClose": 97.9,
-          "dayChange": 1.3,
-          "dayChangePct": 1.33,
-          "tradeDate": "2026-12-03",
+          "dayChange": -0.6,
+          "dayChangePct": -0.61,
+          "tradeDate": "2026-12-02",
           "historyDays": 486,
           "exchange": "TAI",
           "mas": [
@@ -464,8 +464,8 @@ window.__MA_DATA__ = {
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 95.24,
-              "diffPct": 4.15,
+              "value": 95.15,
+              "diffPct": 2.26,
               "direction": "above"
             },
             {
@@ -474,8 +474,8 @@ window.__MA_DATA__ = {
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 104.75,
-              "diffPct": -5.3,
+              "value": 104.72,
+              "diffPct": -7.08,
               "direction": "below"
             },
             {
@@ -485,7 +485,7 @@ window.__MA_DATA__ = {
               "window": 240,
               "available": true,
               "value": 92.22,
-              "diffPct": 7.56,
+              "diffPct": 5.51,
               "direction": "above"
             }
           ],
@@ -497,12 +497,12 @@ window.__MA_DATA__ = {
           "name": "台積電",
           "currency": "NT$",
           "decimals": 1,
-          "price": 2315.0,
-          "prevClose": 2310.0,
-          "dayChange": 5.0,
-          "dayChangePct": 0.22,
-          "tradeDate": "2026-12-03",
-          "historyDays": 486,
+          "price": 2310.0,
+          "prevClose": 2280.0,
+          "dayChange": 30.0,
+          "dayChangePct": 1.32,
+          "tradeDate": "2026-12-02",
+          "historyDays": 485,
           "exchange": "TAI",
           "mas": [
             {
@@ -511,8 +511,8 @@ window.__MA_DATA__ = {
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 2216.0,
-              "diffPct": 4.47,
+              "value": 2212.2,
+              "diffPct": 4.42,
               "direction": "above"
             },
             {
@@ -521,8 +521,8 @@ window.__MA_DATA__ = {
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 2365.2,
-              "diffPct": -2.12,
+              "value": 2366.8,
+              "diffPct": -2.4,
               "direction": "below"
             },
             {
@@ -531,8 +531,8 @@ window.__MA_DATA__ = {
               "daysLabel": "240日",
               "window": 240,
               "available": true,
-              "value": 2145.6,
-              "diffPct": 7.89,
+              "value": 2142.1,
+              "diffPct": 7.84,
               "direction": "above"
             }
           ],
@@ -544,11 +544,11 @@ window.__MA_DATA__ = {
           "name": "主動統一台股增長",
           "currency": "NT$",
           "decimals": 2,
-          "price": 24.15,
+          "price": 22.9,
           "prevClose": 23.48,
-          "dayChange": 0.67,
-          "dayChangePct": 2.85,
-          "tradeDate": "2026-12-03",
+          "dayChange": -0.58,
+          "dayChangePct": -2.47,
+          "tradeDate": "2026-12-02",
           "historyDays": 380,
           "exchange": "TAI",
           "mas": [
@@ -558,8 +558,8 @@ window.__MA_DATA__ = {
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 22.38,
-              "diffPct": 7.93,
+              "value": 22.31,
+              "diffPct": 2.63,
               "direction": "above"
             },
             {
@@ -568,8 +568,8 @@ window.__MA_DATA__ = {
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 27.14,
-              "diffPct": -11.01,
+              "value": 27.12,
+              "diffPct": -15.55,
               "direction": "below"
             },
             {
@@ -578,8 +578,8 @@ window.__MA_DATA__ = {
               "daysLabel": "240日",
               "window": 240,
               "available": true,
-              "value": 25.06,
-              "diffPct": -3.62,
+              "value": 25.05,
+              "diffPct": -8.59,
               "direction": "below"
             }
           ],
