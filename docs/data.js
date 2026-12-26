@@ -1,6 +1,6 @@
 window.__MA_DATA__ = {
-  "updatedAtTw": "2026-12-26 10:18",
-  "updatedAtIso": "2026-12-26T10:18:01+08:00",
+  "updatedAtTw": "2026-12-26 15:51",
+  "updatedAtIso": "2026-12-26T15:51:31+08:00",
   "groups": [
     {
       "id": "us_indices",
@@ -292,53 +292,6 @@ window.__MA_DATA__ = {
               "value": 329.38,
               "diffPct": -12.2,
               "direction": "below"
-            }
-          ],
-          "status": "ok"
-        },
-        {
-          "symbol": "TSLA",
-          "display": "TSLA",
-          "name": "特斯拉 Tesla",
-          "currency": "$",
-          "decimals": 2,
-          "price": 393.52,
-          "prevClose": 394.02,
-          "dayChange": -0.5,
-          "dayChangePct": -0.13,
-          "tradeDate": "2026-12-24",
-          "historyDays": 501,
-          "exchange": "NMS",
-          "mas": [
-            {
-              "key": "ma20",
-              "label": "月線",
-              "daysLabel": "20日",
-              "window": 20,
-              "available": true,
-              "value": 385.5,
-              "diffPct": 2.08,
-              "direction": "above"
-            },
-            {
-              "key": "ma60",
-              "label": "季線",
-              "daysLabel": "60日",
-              "window": 60,
-              "available": true,
-              "value": 381.47,
-              "diffPct": 3.16,
-              "direction": "above"
-            },
-            {
-              "key": "ma240",
-              "label": "年線",
-              "daysLabel": "240日",
-              "window": 240,
-              "available": true,
-              "value": 385.4,
-              "diffPct": 2.11,
-              "direction": "above"
             }
           ],
           "status": "ok"

@@ -20,7 +20,6 @@
       "currency": "$",
       "items": [
         { "symbol": "GOOG", "display": "GOOG", "name": "谷歌 Alphabet", "decimals": 2 },
-        { "symbol": "TSLA", "display": "TSLA", "name": "特斯拉 Tesla", "decimals": 2 },
         { "symbol": "IBIT", "display": "IBIT", "name": "比特幣 ETF", "decimals": 2 },
         { "symbol": "SOXX", "display": "SOXX", "name": "半導體 ETF（拆股後）", "decimals": 2 }
       ]
