@@ -1,6 +1,6 @@
 {
-  "updatedAtTw": "2026-12-29 22:55",
-  "updatedAtIso": "2026-12-29T22:55:11+08:00",
+  "updatedAtTw": "2026-12-30 10:39",
+  "updatedAtIso": "2026-12-30T10:39:51+08:00",
   "groups": [
     {
       "id": "us_indices",
@@ -13,10 +13,10 @@
           "name": "標普 500 指數",
           "currency": "",
           "decimals": 2,
-          "price": 7410.33,
+          "price": 7393.4,
           "prevClose": 7418.97,
-          "dayChange": -8.64,
-          "dayChangePct": -0.12,
+          "dayChange": -25.57,
+          "dayChangePct": -0.34,
           "tradeDate": "2026-12-29",
           "historyDays": 501,
           "exchange": "SNP",
@@ -27,8 +27,8 @@
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 7250.74,
-              "diffPct": 2.2,
+              "value": 7249.9,
+              "diffPct": 1.98,
               "direction": "above"
             },
             {
@@ -37,8 +37,8 @@
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 7456.95,
-              "diffPct": -0.63,
+              "value": 7456.67,
+              "diffPct": -0.85,
               "direction": "below"
             },
             {
@@ -47,8 +47,8 @@
               "daysLabel": "240日",
               "window": 240,
               "available": true,
-              "value": 7311.54,
-              "diffPct": 1.35,
+              "value": 7311.47,
+              "diffPct": 1.12,
               "direction": "above"
             }
           ],
@@ -60,10 +60,10 @@
           "name": "那斯達克綜合",
           "currency": "",
           "decimals": 2,
-          "price": 25056.41,
+          "price": 24936.33,
           "prevClose": 25090.63,
-          "dayChange": -34.22,
-          "dayChangePct": -0.14,
+          "dayChange": -154.3,
+          "dayChangePct": -0.61,
           "tradeDate": "2026-12-29",
           "historyDays": 501,
           "exchange": "NIM",
@@ -74,8 +74,8 @@
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 24329.26,
-              "diffPct": 2.99,
+              "value": 24323.25,
+              "diffPct": 2.52,
               "direction": "above"
             },
             {
@@ -84,8 +84,8 @@
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 25188.93,
-              "diffPct": -0.53,
+              "value": 25186.92,
+              "diffPct": -0.99,
               "direction": "below"
             },
             {
@@ -94,9 +94,9 @@
               "daysLabel": "240日",
               "window": 240,
               "available": true,
-              "value": 24954.05,
-              "diffPct": 0.41,
-              "direction": "above"
+              "value": 24953.55,
+              "diffPct": -0.07,
+              "direction": "below"
             }
           ],
           "status": "ok"
@@ -107,10 +107,10 @@
           "name": "道瓊工業指數",
           "currency": "",
           "decimals": 2,
-          "price": 50529.55,
+          "price": 50455.94,
           "prevClose": 50481.92,
-          "dayChange": 47.63,
-          "dayChangePct": 0.09,
+          "dayChange": -25.98,
+          "dayChangePct": -0.05,
           "tradeDate": "2026-12-29",
           "historyDays": 501,
           "exchange": "DJI",
@@ -121,8 +121,8 @@
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 49903.17,
-              "diffPct": 1.26,
+              "value": 49899.49,
+              "diffPct": 1.12,
               "direction": "above"
             },
             {
@@ -131,8 +131,8 @@
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 51014.39,
-              "diffPct": -0.95,
+              "value": 51013.17,
+              "diffPct": -1.09,
               "direction": "below"
             },
             {
@@ -141,8 +141,8 @@
               "daysLabel": "240日",
               "window": 240,
               "available": true,
-              "value": 50591.86,
-              "diffPct": -0.12,
+              "value": 50591.55,
+              "diffPct": -0.27,
               "direction": "below"
             }
           ],
@@ -154,10 +154,10 @@
           "name": "費城半導體",
           "currency": "",
           "decimals": 2,
-          "price": 9715.0,
+          "price": 9634.8,
           "prevClose": 9825.07,
-          "dayChange": -110.07,
-          "dayChangePct": -1.12,
+          "dayChange": -190.27,
+          "dayChangePct": -1.94,
           "tradeDate": "2026-12-29",
           "historyDays": 501,
           "exchange": "NIM",
@@ -168,8 +168,8 @@
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 9518.24,
-              "diffPct": 2.07,
+              "value": 9514.23,
+              "diffPct": 1.27,
               "direction": "above"
             },
             {
@@ -178,8 +178,8 @@
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 10322.4,
-              "diffPct": -5.88,
+              "value": 10321.06,
+              "diffPct": -6.65,
               "direction": "below"
             },
             {
@@ -188,8 +188,8 @@
               "daysLabel": "240日",
               "window": 240,
               "available": true,
-              "value": 10583.53,
-              "diffPct": -8.21,
+              "value": 10583.2,
+              "diffPct": -8.96,
               "direction": "below"
             }
           ],
@@ -201,10 +201,10 @@
           "name": "羅素 2000",
           "currency": "",
           "decimals": 2,
-          "price": 2695.41,
+          "price": 2686.33,
           "prevClose": 2692.19,
-          "dayChange": 3.22,
-          "dayChangePct": 0.12,
+          "dayChange": -5.86,
+          "dayChangePct": -0.22,
           "tradeDate": "2026-12-29",
           "historyDays": 501,
           "exchange": "WCB",
@@ -215,9 +215,9 @@
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 2694.65,
-              "diffPct": 0.03,
-              "direction": "above"
+              "value": 2694.19,
+              "diffPct": -0.29,
+              "direction": "below"
             },
             {
               "key": "ma60",
@@ -225,8 +225,8 @@
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 2745.4,
-              "diffPct": -1.82,
+              "value": 2745.24,
+              "diffPct": -2.15,
               "direction": "below"
             },
             {
@@ -235,8 +235,8 @@
               "daysLabel": "240日",
               "window": 240,
               "available": true,
-              "value": 2791.41,
-              "diffPct": -3.44,
+              "value": 2791.37,
+              "diffPct": -3.76,
               "direction": "below"
             }
           ],
@@ -255,10 +255,10 @@
           "name": "谷歌 Alphabet",
           "currency": "$",
           "decimals": 2,
-          "price": 283.99,
+          "price": 281.75,
           "prevClose": 285.76,
-          "dayChange": -1.77,
-          "dayChangePct": -0.62,
+          "dayChange": -4.01,
+          "dayChangePct": -1.4,
           "tradeDate": "2026-12-29",
           "historyDays": 501,
           "exchange": "NMS",
@@ -269,8 +269,8 @@
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 279.23,
-              "diffPct": 1.71,
+              "value": 279.11,
+              "diffPct": 0.94,
               "direction": "above"
             },
             {
@@ -279,8 +279,8 @@
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 296.98,
-              "diffPct": -4.38,
+              "value": 296.95,
+              "diffPct": -5.12,
               "direction": "below"
             },
             {
@@ -289,8 +289,8 @@
               "daysLabel": "240日",
               "window": 240,
               "available": true,
-              "value": 328.95,
-              "diffPct": -13.67,
+              "value": 328.94,
+              "diffPct": -14.35,
               "direction": "below"
             }
           ],
@@ -302,10 +302,10 @@
           "name": "比特幣 ETF",
           "currency": "$",
           "decimals": 2,
-          "price": 27.36,
+          "price": 27.11,
           "prevClose": 27.52,
-          "dayChange": -0.16,
-          "dayChangePct": -0.58,
+          "dayChange": -0.41,
+          "dayChangePct": -1.49,
           "tradeDate": "2026-12-29",
           "historyDays": 501,
           "exchange": "NGM",
@@ -316,8 +316,8 @@
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 27.52,
-              "diffPct": -0.59,
+              "value": 27.51,
+              "diffPct": -1.45,
               "direction": "below"
             },
             {
@@ -326,8 +326,8 @@
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 37.49,
-              "diffPct": -27.02,
+              "value": 37.48,
+              "diffPct": -27.68,
               "direction": "below"
             },
             {
@@ -337,7 +337,7 @@
               "window": 240,
               "available": true,
               "value": 40.07,
-              "diffPct": -31.72,
+              "diffPct": -32.34,
               "direction": "below"
             }
           ],
@@ -349,10 +349,10 @@
           "name": "半導體 ETF（拆股後）",
           "currency": "$",
           "decimals": 2,
-          "price": 141.2,
+          "price": 139.97,
           "prevClose": 142.61,
-          "dayChange": -1.41,
-          "dayChangePct": -0.99,
+          "dayChange": -2.64,
+          "dayChangePct": -1.85,
           "tradeDate": "2026-12-29",
           "historyDays": 501,
           "exchange": "NGM",
@@ -363,8 +363,8 @@
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 139.04,
-              "diffPct": 1.56,
+              "value": 138.97,
+              "diffPct": 0.72,
               "direction": "above"
             },
             {
@@ -373,8 +373,8 @@
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 151.76,
-              "diffPct": -6.96,
+              "value": 151.74,
+              "diffPct": -7.76,
               "direction": "below"
             },
             {
@@ -384,7 +384,7 @@
               "window": 240,
               "available": true,
               "value": 155.71,
-              "diffPct": -9.32,
+              "diffPct": -10.11,
               "direction": "below"
             }
           ],
@@ -403,11 +403,11 @@
           "name": "元大台灣50",
           "currency": "NT$",
           "decimals": 2,
-          "price": 90.8,
+          "price": 90.15,
           "prevClose": 88.85,
-          "dayChange": 1.95,
-          "dayChangePct": 2.19,
-          "tradeDate": "2026-12-29",
+          "dayChange": 1.3,
+          "dayChangePct": 1.46,
+          "tradeDate": "2026-12-30",
           "historyDays": 485,
           "exchange": "TAI",
           "mas": [
@@ -417,8 +417,8 @@
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 90.98,
-              "diffPct": -0.19,
+              "value": 90.94,
+              "diffPct": -0.87,
               "direction": "below"
             },
             {
@@ -427,8 +427,8 @@
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 98.85,
-              "diffPct": -8.14,
+              "value": 98.84,
+              "diffPct": -8.79,
               "direction": "below"
             },
             {
@@ -438,7 +438,7 @@
               "window": 240,
               "available": true,
               "value": 94.22,
-              "diffPct": -3.63,
+              "diffPct": -4.32,
               "direction": "below"
             }
           ],
@@ -451,11 +451,11 @@
           "currency": "NT$",
           "decimals": 1,
           "price": 2140.0,
-          "prevClose": 2120.0,
-          "dayChange": 20.0,
-          "dayChangePct": 0.94,
-          "tradeDate": "2026-12-29",
-          "historyDays": 484,
+          "prevClose": 2140.0,
+          "dayChange": 0.0,
+          "dayChangePct": 0.0,
+          "tradeDate": "2026-12-30",
+          "historyDays": 485,
           "exchange": "TAI",
           "mas": [
             {
@@ -464,8 +464,8 @@
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 2137.2,
-              "diffPct": 0.13,
+              "value": 2130.2,
+              "diffPct": 0.46,
               "direction": "above"
             },
             {
@@ -474,8 +474,8 @@
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 2268.1,
-              "diffPct": -5.65,
+              "value": 2262.1,
+              "diffPct": -5.4,
               "direction": "below"
             },
             {
@@ -484,8 +484,8 @@
               "daysLabel": "240日",
               "window": 240,
               "available": true,
-              "value": 2190.1,
-              "diffPct": -2.29,
+              "value": 2192.4,
+              "diffPct": -2.39,
               "direction": "below"
             }
           ],
@@ -497,11 +497,11 @@
           "name": "主動統一台股增長",
           "currency": "NT$",
           "decimals": 2,
-          "price": 20.41,
+          "price": 19.9,
           "prevClose": 19.37,
-          "dayChange": 1.04,
-          "dayChangePct": 5.37,
-          "tradeDate": "2026-12-29",
+          "dayChange": 0.53,
+          "dayChangePct": 2.74,
+          "tradeDate": "2026-12-30",
           "historyDays": 398,
           "exchange": "TAI",
           "mas": [
@@ -511,8 +511,8 @@
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 20.96,
-              "diffPct": -2.63,
+              "value": 20.93,
+              "diffPct": -4.94,
               "direction": "below"
             },
             {
@@ -521,8 +521,8 @@
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 24.4,
-              "diffPct": -16.36,
+              "value": 24.39,
+              "diffPct": -18.43,
               "direction": "below"
             },
             {
@@ -532,7 +532,7 @@
               "window": 240,
               "available": true,
               "value": 25.38,
-              "diffPct": -19.59,
+              "diffPct": -21.6,
               "direction": "below"
             }
           ],
