@@ -1,6 +1,6 @@
 window.__MA_DATA__ = {
-  "updatedAtTw": "2027-01-01 10:42",
-  "updatedAtIso": "2027-01-01T10:42:08+08:00",
+  "updatedAtTw": "2027-01-01 22:52",
+  "updatedAtIso": "2027-01-01T22:52:25+08:00",
   "groups": [
     {
       "id": "us_indices",
@@ -403,12 +403,12 @@ window.__MA_DATA__ = {
           "name": "元大台灣50",
           "currency": "NT$",
           "decimals": 2,
-          "price": 91.5,
-          "prevClose": 90.8,
-          "dayChange": 0.7,
-          "dayChangePct": 0.77,
-          "tradeDate": "2026-12-30",
-          "historyDays": 485,
+          "price": 90.9,
+          "prevClose": 91.5,
+          "dayChange": -0.6,
+          "dayChangePct": -0.66,
+          "tradeDate": "2026-12-31",
+          "historyDays": 486,
           "exchange": "TAI",
           "mas": [
             {
@@ -417,8 +417,8 @@ window.__MA_DATA__ = {
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 90.66,
-              "diffPct": 0.93,
+              "value": 90.34,
+              "diffPct": 0.63,
               "direction": "above"
             },
             {
@@ -427,8 +427,8 @@ window.__MA_DATA__ = {
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 98.49,
-              "diffPct": -7.1,
+              "value": 98.08,
+              "diffPct": -7.32,
               "direction": "below"
             },
             {
@@ -437,8 +437,8 @@ window.__MA_DATA__ = {
               "daysLabel": "240日",
               "window": 240,
               "available": true,
-              "value": 94.32,
-              "diffPct": -2.99,
+              "value": 94.41,
+              "diffPct": -3.72,
               "direction": "below"
             }
           ],
@@ -497,12 +497,12 @@ window.__MA_DATA__ = {
           "name": "主動統一台股增長",
           "currency": "NT$",
           "decimals": 2,
-          "price": 20.33,
-          "prevClose": 20.41,
+          "price": 20.25,
+          "prevClose": 20.33,
           "dayChange": -0.08,
           "dayChangePct": -0.39,
-          "tradeDate": "2026-12-30",
-          "historyDays": 399,
+          "tradeDate": "2026-12-31",
+          "historyDays": 400,
           "exchange": "TAI",
           "mas": [
             {
@@ -511,8 +511,8 @@ window.__MA_DATA__ = {
               "daysLabel": "20日",
               "window": 20,
               "available": true,
-              "value": 20.8,
-              "diffPct": -2.27,
+              "value": 20.67,
+              "diffPct": -2.03,
               "direction": "below"
             },
             {
@@ -521,8 +521,8 @@ window.__MA_DATA__ = {
               "daysLabel": "60日",
               "window": 60,
               "available": true,
-              "value": 24.22,
-              "diffPct": -16.05,
+              "value": 24.01,
+              "diffPct": -15.67,
               "direction": "below"
             },
             {
@@ -531,8 +531,8 @@ window.__MA_DATA__ = {
               "daysLabel": "240日",
               "window": 240,
               "available": true,
-              "value": 25.4,
-              "diffPct": -19.96,
+              "value": 25.41,
+              "diffPct": -20.32,
               "direction": "below"
             }
           ],
