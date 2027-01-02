@@ -1,6 +1,6 @@
 window.__MA_DATA__ = {
-  "updatedAtTw": "2027-01-01 22:52",
-  "updatedAtIso": "2027-01-01T22:52:25+08:00",
+  "updatedAtTw": "2027-01-02 10:40",
+  "updatedAtIso": "2027-01-02T10:40:33+08:00",
   "groups": [
     {
       "id": "us_indices",
